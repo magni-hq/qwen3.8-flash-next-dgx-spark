@@ -1,0 +1,617 @@
+ready in 247 s (V4-mixedchunk)
+Exception in thread Thread-13 (worker):
+Exception in thread Thread-8 (worker):
+Exception in thread Thread-12 (worker):
+Exception in thread Thread-11 (worker):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Exception in thread Thread-16 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-4 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-2 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-5 (worker):
+Exception in thread Thread-9 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-10 (worker):
+Exception in thread Thread-7 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-3 (worker):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Exception in thread Thread-15 (worker):
+Exception in thread Thread-6 (worker):
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Traceback (most recent call last):
+Traceback (most recent call last):
+Exception in thread Thread-14 (worker):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Traceback (most recent call last):
+Traceback (most recent call last):
+Exception in thread Thread-1 (worker):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Traceback (most recent call last):
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self.run()
+    self.run()
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+    self._target(*self._args, **self._kwargs)
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self.run()
+  File "/root/kit/quality.py", line 26, in worker
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/root/kit/quality.py", line 26, in worker
+    self.run()
+    self._target(*self._args, **self._kwargs)
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+    self._target(*self._args, **self._kwargs)
+    self._target(*self._args, **self._kwargs)
+    self._target(*self._args, **self._kwargs)
+    self.run()
+    self._target(*self._args, **self._kwargs)
+    self.run()
+  File "/root/kit/quality.py", line 26, in worker
+  File "/root/kit/quality.py", line 26, in worker
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    txt = ask(qs[i]["q"])
+    self._target(*self._args, **self._kwargs)
+  File "/root/kit/quality.py", line 26, in worker
+    txt = ask(qs[i]["q"])
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/root/kit/quality.py", line 26, in worker
+    txt = ask(qs[i]["q"])
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+  File "/root/kit/quality.py", line 26, in worker
+  File "/root/kit/quality.py", line 26, in worker
+          ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+    self._target(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^
+    txt = ask(qs[i]["q"])
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    txt = ask(qs[i]["q"])
+  File "/root/kit/quality.py", line 26, in worker
+    txt = ask(qs[i]["q"])
+    self._target(*self._args, **self._kwargs)
+  File "/root/kit/quality.py", line 26, in worker
+  File "/root/kit/quality.py", line 15, in ask
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+    txt = ask(qs[i]["q"])
+    self._target(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+  File "/root/kit/quality.py", line 26, in worker
+    txt = ask(qs[i]["q"])
+    txt = ask(qs[i]["q"])
+  File "/root/kit/quality.py", line 15, in ask
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+          ^^^^^^^^^^^^^^^
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+  File "/root/kit/quality.py", line 26, in worker
+    self._target(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+    txt = ask(qs[i]["q"])
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+  File "/root/kit/quality.py", line 15, in ask
+  File "/root/kit/quality.py", line 26, in worker
+  File "/root/kit/quality.py", line 26, in worker
+    txt = ask(qs[i]["q"])
+  File "/root/kit/quality.py", line 26, in worker
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    txt = ask(qs[i]["q"])
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+          ^^^^^^^^^^^^^^^
+    txt = ask(qs[i]["q"])
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    txt = ask(qs[i]["q"])
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+          ^^^^^^^^^^^^^^^
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+  File "/root/kit/quality.py", line 15, in ask
+          ^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    txt = ask(qs[i]["q"])
+  File "/root/kit/quality.py", line 15, in ask
+  File "/root/kit/quality.py", line 15, in ask
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+  File "/root/kit/quality.py", line 15, in ask
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+  File "/root/kit/quality.py", line 15, in ask
+  File "/root/kit/quality.py", line 15, in ask
+  File "/root/kit/quality.py", line 26, in worker
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    return opener.open(url, data, timeout)
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    return opener.open(url, data, timeout)
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    return opener.open(url, data, timeout)
+    return opener.open(url, data, timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    txt = ask(qs[i]["q"])
+    return opener.open(url, data, timeout)
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+          ^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 15, in ask
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    return opener.open(url, data, timeout)
+    return opener.open(url, data, timeout)
+    response = self._open(req, data)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    response = self._open(req, data)
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    return opener.open(url, data, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+               ^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    return opener.open(url, data, timeout)
+    return opener.open(url, data, timeout)
+    result = self._call_chain(self.handle_open, protocol, protocol +
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    response = self._open(req, data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    response = self._open(req, data)
+    result = self._call_chain(self.handle_open, protocol, protocol +
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+    return opener.open(url, data, timeout)
+    result = func(*args)
+    result = self._call_chain(self.handle_open, protocol, protocol +
+    r = urllib.request.urlopen(urllib.request.Request(url + "/v1/chat/completions", body,
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    response = self._open(req, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    response = self._open(req, data)
+    response = self._open(req, data)
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    return opener.open(url, data, timeout)
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+               ^^^^^^^^^^^^^^^^^^^^^
+    result = self._call_chain(self.handle_open, protocol, protocol +
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    return self.do_open(http.client.HTTPConnection, req)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    response = self._open(req, data)
+    result = func(*args)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+    result = self._call_chain(self.handle_open, protocol, protocol +
+    result = func(*args)
+    result = self._call_chain(self.handle_open, protocol, protocol +
+    return opener.open(url, data, timeout)
+    result = func(*args)
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    result = func(*args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    response = self._open(req, data)
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = self._call_chain(self.handle_open, protocol, protocol +
+    result = func(*args)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    return self.do_open(http.client.HTTPConnection, req)
+    result = func(*args)
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    result = func(*args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    return self.do_open(http.client.HTTPConnection, req)
+    response = self._open(req, data)
+    result = func(*args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+    result = self._call_chain(self.handle_open, protocol, protocol +
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    return self.do_open(http.client.HTTPConnection, req)
+        ^^^^^^^^^^^^^^^
+    r = h.getresponse()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    result = func(*args)
+    r = h.getresponse()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    return self.do_open(http.client.HTTPConnection, req)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    result = func(*args)
+    return self.do_open(http.client.HTTPConnection, req)
+        ^^^^^^^^^^^^^^^
+    result = func(*args)
+        ^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    r = h.getresponse()
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    r = h.getresponse()
+    response.begin()
+    return self.do_open(http.client.HTTPConnection, req)
+    result = func(*args)
+    response.begin()
+    result = func(*args)
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    return self.do_open(http.client.HTTPConnection, req)
+    response.begin()
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    response.begin()
+        ^^^^^^^^^^^^^^^
+             ^^^^^^^^^^^
+    version, status, reason = self._read_status()
+    version, status, reason = self._read_status()
+    r = h.getresponse()
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    r = h.getresponse()
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    version, status, reason = self._read_status()
+    version, status, reason = self._read_status()
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    raise RemoteDisconnected("Remote end closed connection without"
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    r = h.getresponse()
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    response.begin()
+http.client.RemoteDisconnected: Remote end closed connection without response
+    raise RemoteDisconnected("Remote end closed connection without"
+    return self.do_open(http.client.HTTPConnection, req)
+    version, status, reason = self._read_status()
+    response.begin()
+    raise RemoteDisconnected("Remote end closed connection without"
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+http.client.RemoteDisconnected: Remote end closed connection without response
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    response.begin()
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+                              ^^^^^^^^^^^^^^^^^^^
+http.client.RemoteDisconnected: Remote end closed connection without response
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+    response.begin()
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^
+    version, status, reason = self._read_status()
+    version, status, reason = self._read_status()
+    raise RemoteDisconnected("Remote end closed connection without"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    response.begin()
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+                              ^^^^^^^^^^^^^^^^^^^
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+http.client.RemoteDisconnected: Remote end closed connection without response
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+        ^^^^^^^^^^^^^^^
+    r = h.getresponse()
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    version, status, reason = self._read_status()
+    r = h.getresponse()
+    raise RemoteDisconnected("Remote end closed connection without"
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    raise RemoteDisconnected("Remote end closed connection without"
+    response.begin()
+        ^^^^^^^^^^^^^^^
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+http.client.RemoteDisconnected: Remote end closed connection without response
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    version, status, reason = self._read_status()
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+http.client.RemoteDisconnected: Remote end closed connection without response
+                              ^^^^^^^^^^^^^^^^^^^
+    response.begin()
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    version, status, reason = self._read_status()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+    response.begin()
+    version, status, reason = self._read_status()
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    raise RemoteDisconnected("Remote end closed connection without"
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    raise RemoteDisconnected("Remote end closed connection without"
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+    version, status, reason = self._read_status()
+http.client.RemoteDisconnected: Remote end closed connection without response
+    raise RemoteDisconnected("Remote end closed connection without"
+                              ^^^^^^^^^^^^^^^^^^^
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+http.client.RemoteDisconnected: Remote end closed connection without response
+    version, status, reason = self._read_status()
+http.client.RemoteDisconnected: Remote end closed connection without response
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+http.client.RemoteDisconnected: Remote end closed connection without response
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+    version, status, reason = self._read_status()
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+    raise RemoteDisconnected("Remote end closed connection without"
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+http.client.RemoteDisconnected: Remote end closed connection without response
+                              ^^^^^^^^^^^^^^^^^^^
+    raise RemoteDisconnected("Remote end closed connection without"
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+http.client.RemoteDisconnected: Remote end closed connection without response
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+Traceback (most recent call last):
+  File "/root/kit/quality.py", line 35, in <module>
+    acc = sum(r["ok"] for r in res) / len(res)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kit/quality.py", line 35, in <genexpr>
+    acc = sum(r["ok"] for r in res) / len(res)
+              ~^^^^^^
+TypeError: 'NoneType' object is not subscriptable

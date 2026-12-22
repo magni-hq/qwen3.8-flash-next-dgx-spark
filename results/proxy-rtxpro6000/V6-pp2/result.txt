@@ -1,0 +1,38 @@
+BOOT FAILED
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+[1;33m'--mamba-scheduler-strategy' is deprecated and will be removed in a future release. Use '--mamba-radix-cache-strategy' instead.[0m
+[1;33m'--cuda-graph-max-bs' is deprecated and will be removed in a future release. Use '--cuda-graph-max-bs-decode' instead.[0m
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'mrope_interleaved'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'mrope_interleaved'}
+[2026-11-23 01:53:42] Disabling breakable prefill CUDA graph by default for pipeline parallelism. Set --cuda-graph-backend-prefill=breakable to opt in.
+[2026-11-23 01:53:42] Setting page size to 64 for compressed QSA (full//ratio compressed addressing).
+[2026-11-23 01:53:42] FlashInfer allreduce fusion is forcibly disabled via --enforce-disable-flashinfer-allreduce-fusion.
+[2026-11-23 01:53:42] Attention backend not specified. Use flashinfer backend by default.
+[2026-11-23 01:53:42] --enable-linear-replayssm-spec: setting --mamba-ssm-dtype float32 (the closed-loop exact fold keeps the SSM checkpoint bit-identical to the recurrent baseline).
+[2026-11-23 01:53:42] Use flashinfer_cutlass as MoE runner backend on SM120 for modelopt_fp4 (trtllm-gen MoE kernels are SM100-only)
+[2026-11-23 01:53:42] Pipeline parallelism is incompatible with overlap schedule.
+[2026-11-23 01:53:42] Non-overlap (synchronous) spec v2 is used for eagle/eagle3/standalone speculative decoding.
+[2026-11-23 01:53:42] kill_process_tree called: parent_pid=15009, include_parent=False, pid=15009
+Traceback (most recent call last):
+  File "/opt/sglang/bin/sglang", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/cli/main.py", line 40, in main
+    serve(args, extra_argv)
+  File "/sgl-workspace/sglang/python/sglang/cli/serve.py", line 205, in serve
+    registered.backend.run(request)
+  File "/sgl-workspace/sglang/python/sglang/cli/serve.py", line 99, in _run_llm
+    run_server(server_args)
+  File "/sgl-workspace/sglang/python/sglang/launch_server.py", line 59, in run_server
+    launch_server(server_args)
+  File "/sgl-workspace/sglang/python/sglang/srt/entrypoints/http_server.py", line 2820, in launch_server
+    ) = Engine._launch_subprocesses(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/entrypoints/engine.py", line 1076, in _launch_subprocesses
+    server_args.check_server_args()
+  File "/sgl-workspace/sglang/python/sglang/srt/server_args.py", line 4162, in check_server_args
+    check_server_args(self)
+  File "/sgl-workspace/sglang/python/sglang/srt/arg_groups/validation_hook.py", line 53, in check_server_args
+    cfg.disable_overlap_schedule and cfg.speculative_algorithm is None
+AssertionError: Pipeline parallelism is not compatible with overlap schedule, speculative decoding

@@ -1,0 +1,2 @@
+ready in 267 s (V1-fp8dense)
+stopped V1-fp8dense (pid 6054)

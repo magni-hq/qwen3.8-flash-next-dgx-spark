@@ -1,0 +1,174 @@
+=== 01:09:40Z V0-base
+rc=0
+ready in 383 s (V0-base)
+GSM8K-100 acc 0.98
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.51 tok/round, P(>=k drafts) [0.928, 0.838, 0.76], TPOT 3.4 ms (297.5 tok/s/stream), 239.3 out tok/s, mean out 240 tok
+sharegpt c=1 n=16 err=0: accept 2.74 tok/round, P(>=k drafts) [0.767, 0.577, 0.403], TPOT 4.3 ms (233.6 tok/s/stream), 178.5 out tok/s, mean out 249 tok
+=== 01:17:43Z V1-fp8dense
+rc=0
+ready in 267 s (V1-fp8dense)
+GSM8K-100 acc 0.97
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.49 tok/round, P(>=k drafts) [0.916, 0.827, 0.759], TPOT 3.5 ms (285.2 tok/s/stream), 228.5 out tok/s, mean out 248 tok
+sharegpt c=1 n=16 err=0: accept 2.72 tok/round, P(>=k drafts) [0.768, 0.553, 0.392], TPOT 4.5 ms (225.1 tok/s/stream), 188.7 out tok/s, mean out 248 tok
+=== 01:24:02Z V3-mrr64
+rc=0
+ready in 252 s (V3-mrr64)
+GSM8K-100 acc 0.98
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.51 tok/round, P(>=k drafts) [0.921, 0.846, 0.753], TPOT 3.4 ms (297.7 tok/s/stream), 248.0 out tok/s, mean out 246 tok
+sharegpt c=1 n=16 err=0: accept 2.69 tok/round, P(>=k drafts) [0.751, 0.55, 0.385], TPOT 4.4 ms (231.0 tok/s/stream), 198.5 out tok/s, mean out 253 tok
+=== 01:29:30Z V5-radix
+rc=0
+ready in 246 s (V5-radix)
+GSM8K-100 acc 0.97
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.49 tok/round, P(>=k drafts) [0.914, 0.832, 0.756], TPOT 3.4 ms (295.8 tok/s/stream), 231.3 out tok/s, mean out 242 tok
+sharegpt c=1 n=16 err=0: accept 2.69 tok/round, P(>=k drafts) [0.749, 0.552, 0.391], TPOT 4.4 ms (230.2 tok/s/stream), 194.7 out tok/s, mean out 256 tok
+=== 01:35:14Z V4-mixedchunk
+rc=0
+ready in 247 s (V4-mixedchunk)
+Exception in thread Thread-13 (worker):
+Exception in thread Thread-8 (worker):
+Exception in thread Thread-12 (worker):
+Exception in thread Thread-11 (worker):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Exception in thread Thread-16 (worker):
+=== 01:39:28Z V8-spec45
+rc=3
+BOOT FAILED
+    forward_fn()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 324, in forward_fn
+    self._dummy_run(
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 639, in _dummy_run
+    mr.attn_backend.init_forward_metadata(forward_batch)
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py", line 1097, in init_forward_metadata
+    attn_backend.init_forward_metadata(forward_batch)
+=== 01:43:24Z V9-spec56
+rc=3
+BOOT FAILED
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 324, in forward_fn
+    self._dummy_run(
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 639, in _dummy_run
+    mr.attn_backend.init_forward_metadata(forward_batch)
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py", line 1097, in init_forward_metadata
+    attn_backend.init_forward_metadata(forward_batch)
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py", line 728, in init_forward_metadata
+=== 01:47:19Z V7-fp8kv
+rc=0
+ready in 257 s (V7-fp8kv)
+GSM8K-100 acc 0.96
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.43 tok/round, P(>=k drafts) [0.917, 0.813, 0.703], TPOT 3.5 ms (289.4 tok/s/stream), 234.4 out tok/s, mean out 241 tok
+sharegpt c=1 n=16 err=0: accept 2.62 tok/round, P(>=k drafts) [0.752, 0.523, 0.35], TPOT 4.5 ms (223.0 tok/s/stream), 182.6 out tok/s, mean out 254 tok
+=== 01:53:13Z V6-pp2
+rc=3
+BOOT FAILED
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+[1;33m'--mamba-scheduler-strategy' is deprecated and will be removed in a future release. Use '--mamba-radix-cache-strategy' instead.[0m
+[1;33m'--cuda-graph-max-bs' is deprecated and will be removed in a future release. Use '--cuda-graph-max-bs-decode' instead.[0m
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'mrope_interleaved'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'mrope_interleaved'}
+[2026-11-23 01:53:42] Disabling breakable prefill CUDA graph by default for pipeline parallelism. Set --cuda-graph-backend-prefill=breakable to opt in.
+hot tokens 32768 (from text 6815, special 9); reply-token coverage 1.0000 over 7816 tokens -> /root/kit/hot32k.pt
+=== 01:53:56Z V2-tokmap-naive
+rc=3
+BOOT FAILED
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [64,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [65,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [66,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [67,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [68,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [69,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+/__w/pytorch/pytorch/aten/src/ATen/native/cuda/IndexKernelUtils.cu:19: vectorized_gather_kernel: block: [32704,0,0], thread: [70,0,0] Assertion `ind >=0 && ind < ind_dim_size && "vectorized gather kernel index out of bounds"` failed.
+=== 01:57:37Z ALL DONE
+AB DONE 02:15:58Z
+=== 02:16:04Z V14-topk2
+rc=3
+BOOT FAILED
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+[1;33m'--mamba-scheduler-strategy' is deprecated and will be removed in a future release. Use '--mamba-radix-cache-strategy' instead.[0m
+[1;33m'--cuda-graph-max-bs' is deprecated and will be removed in a future release. Use '--cuda-graph-max-bs-decode' instead.[0m
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_interleaved', 'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_interleaved', 'mrope_section'}
+[2026-11-23 02:16:27] Breakable CUDA graph is incompatible with multimodal model; disabling prefill CUDA graph.
+[2026-11-23 02:16:27] Setting page size to 64 for compressed QSA (full//ratio compressed addressing).
+[2026-11-23 02:16:27] FlashInfer allreduce fusion is forcibly disabled via --enforce-disable-flashinfer-allreduce-fusion.
+[2026-11-23 02:16:27] Attention backend not specified. Use flashinfer backend by default.
+[2026-11-23 02:16:27] kill_process_tree called: parent_pid=22165, include_parent=False, pid=22165
+Traceback (most recent call last):
+  File "/opt/sglang/bin/sglang", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/cli/main.py", line 40, in main
+    serve(args, extra_argv)
+  File "/sgl-workspace/sglang/python/sglang/cli/serve.py", line 205, in serve
+    registered.backend.run(request)
+  File "/sgl-workspace/sglang/python/sglang/cli/serve.py", line 99, in _run_llm
+    run_server(server_args)
+  File "/sgl-workspace/sglang/python/sglang/launch_server.py", line 21, in run_server
+    server_args.resolve_once()
+  File "/sgl-workspace/sglang/python/sglang/srt/server_args.py", line 3709, in resolve_once
+    run_resolution_pipeline(self)
+  File "/sgl-workspace/sglang/python/sglang/srt/arg_groups/pipeline.py", line 267, in run_resolution_pipeline
+    handle_linear_attn_backend(server_args)
+  File "/sgl-workspace/sglang/python/sglang/srt/arg_groups/attention_hook.py", line 385, in handle_linear_attn_backend
+    raise ValueError(
+ValueError: --enable-linear-replayssm-spec requires a linear draft chain (--speculative-eagle-topk in {None, 1}); the chunked verify kernel uses a strictly-lower causal mask and is invalid for EAGLE tree verify. Got --speculative-eagle-topk=2.
+=== 02:16:34Z V15-spec23
+rc=0
+ready in 222 s (V15-spec23)
+GSM8K-100 acc 0.99
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 2.78 tok/round, P(>=k drafts) [0.93, 0.849], TPOT 3.9 ms (259.8 tok/s/stream), 221.6 out tok/s, mean out 247 tok
+sharegpt c=1 n=16 err=0: accept 2.32 tok/round, P(>=k drafts) [0.768, 0.556], TPOT 4.6 ms (218.6 tok/s/stream), 190.8 out tok/s, mean out 255 tok
+=== 02:21:52Z V12-prefix-base
+shared-prefix n=24 c=4: prompt 4809 tok, cached 0.0%, TTFT mean 868 ms p50 785 p99 1463 (warm-up TTFT 527 ms)
+=== 02:26:13Z V13-prefix-radix
+shared-prefix n=24 c=4: prompt 4809 tok, cached 94.1%, TTFT mean 425 ms p50 376 p99 902 (warm-up TTFT 553 ms)
+AFTER2 DONE 02:30:04Z
+=== 02:30:20Z V16-tokmap32k-fixed
+rc=0
+ready in 221 s (V16-tokmap32k-fixed)
+GSM8K-100 acc 0.97
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.25 tok/round, P(>=k drafts) [0.877, 0.739, 0.633], TPOT 3.3 ms (303.6 tok/s/stream), 251.1 out tok/s, mean out 242 tok
+sharegpt c=1 n=16 err=0: accept 2.45 tok/round, P(>=k drafts) [0.68, 0.463, 0.307], TPOT 4.4 ms (230.0 tok/s/stream), 198.9 out tok/s, mean out 250 tok
+[2026-11-23 02:33:39 TP0] [flashnext-tp-hot-head] installed: tp=2, replicated draft head (32768, 2560) from 32768 hot ids
+[2026-11-23 02:33:39 TP1] [flashnext-tp-hot-head] installed: tp=2, replicated draft head (32768, 2560) from 32768 hot ids
+=== 02:35:33Z V17-tokmap64k-fixed
+rc=0
+ready in 231 s (V17-tokmap64k-fixed)
+GSM8K-100 acc 0.97
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.42 tok/round, P(>=k drafts) [0.906, 0.801, 0.711], TPOT 3.2 ms (310.0 tok/s/stream), 255.3 out tok/s, mean out 240 tok
+sharegpt c=1 n=16 err=0: accept 2.59 tok/round, P(>=k drafts) [0.725, 0.516, 0.355], TPOT 4.3 ms (236.8 tok/s/stream), 204.6 out tok/s, mean out 254 tok
+[2026-11-23 02:39:03 TP1] [flashnext-tp-hot-head] installed: tp=2, replicated draft head (65536, 2560) from 65536 hot ids
+[2026-11-23 02:39:03 TP0] [flashnext-tp-hot-head] installed: tp=2, replicated draft head (65536, 2560) from 65536 hot ids
+AFTER3 DONE 02:40:53Z
+=== 02:41:03Z V18-profile
+Start profiling.
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+sharegpt c=1 n=1 err=0: accept 2.78 tok/round, P(>=k drafts) [0.804, 0.576, 0.402], TPOT 103.4 ms (9.7 tok/s/stream), 9.6 out tok/s, mean out 256 tok
+total 47612
+drwxr-xr-x 2 root root      108 Nov 23 02:44 .
+drwxr-xr-x 3 root root      135 Nov 23 02:45 ..
+-rw-r--r-- 1 root root 24722187 Nov 23 02:45 1795401882.4020295-TP-0.trace.json.gz
+-rw-r--r-- 1 root root 24029989 Nov 23 02:45 1795401882.4020295-TP-1.trace.json.gz
+AFTER4 DONE 02:45:32Z
+=== 02:48:09Z V19-stack
+GSM8K-100 acc 0.97
+gsm8k c=1 n=16 err=0: accept 3.42 tok/round, P(>=k drafts) [0.905, 0.805, 0.712], TPOT 3.3 ms (300.6 tok/s/stream), 246.4 out tok/s, mean out 249 tok
+sharegpt c=1 n=16 err=0: accept 2.63 tok/round, P(>=k drafts) [0.749, 0.532, 0.359], TPOT 4.3 ms (233.4 tok/s/stream), 197.9 out tok/s, mean out 256 tok
+in~933tok c=16 n=48: 813.5 out tok/s, TTFT mean 559 ms p99 1293 ms, TPOT 16.0 ms (77.7 tok/s/stream)
+in~934tok c=32 n=96: 1065.4 out tok/s, TTFT mean 842 ms p99 2731 ms, TPOT 23.1 ms (50.5 tok/s/stream)
+in~935tok c=64 n=128: 1367.9 out tok/s, TTFT mean 2840 ms p99 8329 ms, TPOT 29.5 ms (39.7 tok/s/stream)
+shared-prefix n=24 c=4: prompt 4809 tok, cached 94.1%, TTFT mean 346 ms p50 375 p99 410 (warm-up TTFT 515 ms)
+fp8 conversions logged: 24
+[2026-11-23 02:51:30 TP0] [flashnext-tp-hot-head] installed: tp=2, replicated draft head (65536, 2560) from 65536 hot ids
+[2026-11-23 02:51:30 TP1] [flashnext-tp-hot-head] installed: tp=2, replicated draft head (65536, 2560) from 65536 hot ids
+AFTER5 DONE 02:54:43Z

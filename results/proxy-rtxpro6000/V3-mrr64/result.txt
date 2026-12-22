@@ -1,0 +1,5 @@
+ready in 252 s (V3-mrr64)
+GSM8K-100 acc 0.98
+[check] rendering of gsm8k-000: chat endpoint 92 prompt tokens, rendered text 92
+gsm8k c=1 n=16 err=0: accept 3.51 tok/round, P(>=k drafts) [0.921, 0.846, 0.753], TPOT 3.4 ms (297.7 tok/s/stream), 248.0 out tok/s, mean out 246 tok
+sharegpt c=1 n=16 err=0: accept 2.69 tok/round, P(>=k drafts) [0.751, 0.55, 0.385], TPOT 4.4 ms (231.0 tok/s/stream), 198.5 out tok/s, mean out 253 tok

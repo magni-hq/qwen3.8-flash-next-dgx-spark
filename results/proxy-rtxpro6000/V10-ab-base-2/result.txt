@@ -1,0 +1,5 @@
+ready in 267 s (V10-ab-base-2)
+in~930tok c=1 n=4: 249.6 out tok/s, TTFT mean 202 ms p99 294 ms, TPOT 3.2 ms (310.1 tok/s/stream)
+in~6994tok c=1 n=3: 188.4 out tok/s, TTFT mean 558 ms p99 570 ms, TPOT 3.1 ms (318.8 tok/s/stream)
+in~14016tok c=1 n=2: 125.5 out tok/s, TTFT mean 1145 ms p99 1163 ms, TPOT 3.5 ms (289.1 tok/s/stream)
+in~935tok c=6 n=18: 721.3 out tok/s, TTFT mean 356 ms p99 631 ms, TPOT 6.4 ms (161.9 tok/s/stream)

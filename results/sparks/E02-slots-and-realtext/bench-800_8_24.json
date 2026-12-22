@@ -1,0 +1,25 @@
+{
+ "ts": "2026-11-23T00:47:58Z",
+ "url": "http://RANK0_HOST:30000",
+ "model": "RadixArk/Qwen3.8-Flash-Next-NVFP4",
+ "out_len": 256,
+ "rows": [
+  {
+   "in_words": 800,
+   "in_tokens_mean": 931.25,
+   "out_len": 256,
+   "concurrency": 8,
+   "requests": 24,
+   "wall_s": 36.75509392100503,
+   "output_tok_s": 167.16050333607743,
+   "req_s": 0.6529707161565524,
+   "ttft_mean": 3.6063695123715056,
+   "ttft_p50": 2.0229402480181307,
+   "ttft_p99": 8.4792242939875,
+   "tpot_mean": 0.02777326022009624,
+   "tpot_p50": 0.028112296290198048,
+   "per_stream_tok_s": 37.153789380860005,
+   "e2e_mean": 10.688550868496046
+  }
+ ]
+}

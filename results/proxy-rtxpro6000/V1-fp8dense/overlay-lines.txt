@@ -1,0 +1,12 @@
+[2026-11-23 01:18:31 TP1] [flashnext-fp8-dense] installed: pattern='(self_attn|linear_attn|shared_expert)'
+[2026-11-23 01:18:31 TP1] [flashnext-fp8-dense] FP8 online #1: model.language_model.layers.0.linear_attn.in_proj_qkvz
+[2026-11-23 01:18:31 TP1] [flashnext-fp8-dense] FP8 online #2: model.language_model.layers.0.linear_attn.in_proj_ba
+[2026-11-23 01:18:31 TP1] [flashnext-fp8-dense] FP8 online #3: model.language_model.layers.0.linear_attn.out_proj
+[2026-11-23 01:18:31 TP0] [flashnext-fp8-dense] installed: pattern='(self_attn|linear_attn|shared_expert)'
+[2026-11-23 01:18:31 TP0] [flashnext-fp8-dense] FP8 online #1: model.language_model.layers.0.linear_attn.in_proj_qkvz
+[2026-11-23 01:18:31 TP0] [flashnext-fp8-dense] FP8 online #2: model.language_model.layers.0.linear_attn.in_proj_ba
+[2026-11-23 01:18:31 TP0] [flashnext-fp8-dense] FP8 online #3: model.language_model.layers.0.linear_attn.out_proj
+[2026-11-23 01:19:01 TP0] [flashnext-fp8-dense] FP8 online #25: model.language_model.layers.4.mlp.shared_expert.down_proj
+[2026-11-23 01:19:01 TP0] [flashnext-fp8-dense] FP8 online #50: model.language_model.layers.9.mlp.shared_expert.down_proj
+[2026-11-23 01:19:01 TP0] [flashnext-fp8-dense] FP8 online #75: model.language_model.layers.14.mlp.shared_expert.down_proj
+[2026-11-23 01:19:01 TP1] [flashnext-fp8-dense] FP8 online #25: model.language_model.layers.4.mlp.shared_expert.down_proj

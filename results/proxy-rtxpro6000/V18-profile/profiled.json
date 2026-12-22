@@ -1,0 +1,54 @@
+{
+ "ts": "2026-11-23T02:44:43Z",
+ "url": "http://127.0.0.1:30000",
+ "max_new": 256,
+ "sets": [
+  {
+   "set": "sharegpt",
+   "conc": 1,
+   "requests": 1,
+   "errors": [],
+   "wall_s": 26.74114447645843,
+   "output_tokens": 256,
+   "verify_rounds": 92,
+   "accept_length": 2.782608695652174,
+   "hist_rounds_by_accepted_drafts": [
+    18,
+    21,
+    16,
+    37
+   ],
+   "p_accept_ge_k": [
+    0.8043478260869565,
+    0.5760869565217391,
+    0.40217391304347827
+   ],
+   "tpot_mean": 0.10343848397480507,
+   "ttft_mean": 0.36358295753598213,
+   "per_stream_tok_s": 9.667581750749306,
+   "output_tok_s": 9.573262663659351,
+   "mean_completion_tokens": 256.0,
+   "finish_length_share": 1.0
+  }
+ ],
+ "requests": [
+  {
+   "id": "sharegpt-000",
+   "set": "sharegpt",
+   "prompt_tokens": 761,
+   "completion_tokens": 256,
+   "ttft": 0.36358295753598213,
+   "e2e": 26.740396371111274,
+   "tpot": 0.10343848397480507,
+   "verify_ct": 92,
+   "accept_length": 2.782608695652174,
+   "hist": [
+    18,
+    21,
+    16,
+    37
+   ],
+   "finish": "length"
+  }
+ ]
+}

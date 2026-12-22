@@ -1,0 +1,31 @@
+BOOT FAILED
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+[1;33m'--mamba-scheduler-strategy' is deprecated and will be removed in a future release. Use '--mamba-radix-cache-strategy' instead.[0m
+[1;33m'--cuda-graph-max-bs' is deprecated and will be removed in a future release. Use '--cuda-graph-max-bs-decode' instead.[0m
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_interleaved', 'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_interleaved', 'mrope_section'}
+[2026-11-23 02:16:27] Breakable CUDA graph is incompatible with multimodal model; disabling prefill CUDA graph.
+[2026-11-23 02:16:27] Setting page size to 64 for compressed QSA (full//ratio compressed addressing).
+[2026-11-23 02:16:27] FlashInfer allreduce fusion is forcibly disabled via --enforce-disable-flashinfer-allreduce-fusion.
+[2026-11-23 02:16:27] Attention backend not specified. Use flashinfer backend by default.
+[2026-11-23 02:16:27] kill_process_tree called: parent_pid=22165, include_parent=False, pid=22165
+Traceback (most recent call last):
+  File "/opt/sglang/bin/sglang", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/cli/main.py", line 40, in main
+    serve(args, extra_argv)
+  File "/sgl-workspace/sglang/python/sglang/cli/serve.py", line 205, in serve
+    registered.backend.run(request)
+  File "/sgl-workspace/sglang/python/sglang/cli/serve.py", line 99, in _run_llm
+    run_server(server_args)
+  File "/sgl-workspace/sglang/python/sglang/launch_server.py", line 21, in run_server
+    server_args.resolve_once()
+  File "/sgl-workspace/sglang/python/sglang/srt/server_args.py", line 3709, in resolve_once
+    run_resolution_pipeline(self)
+  File "/sgl-workspace/sglang/python/sglang/srt/arg_groups/pipeline.py", line 267, in run_resolution_pipeline
+    handle_linear_attn_backend(server_args)
+  File "/sgl-workspace/sglang/python/sglang/srt/arg_groups/attention_hook.py", line 385, in handle_linear_attn_backend
+    raise ValueError(
+ValueError: --enable-linear-replayssm-spec requires a linear draft chain (--speculative-eagle-topk in {None, 1}); the chunked verify kernel uses a strictly-lower causal mask and is invalid for EAGLE tree verify. Got --speculative-eagle-topk=2.

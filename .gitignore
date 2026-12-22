@@ -1,0 +1,24 @@
+# working notes and raw captures stay local (see AGENTS.md)
+docs/
+logs/
+raw/
+trace/
+*.log
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.pt
+
+# secrets
+.env*
+*.pem
+*_ed25519*
+id_rsa*
+
+# agent and editor folders
+.claude/
+.codex/
+.cursor/
+.agents/
+.vscode/
+__pycache__/

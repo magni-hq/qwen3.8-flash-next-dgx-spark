@@ -1,0 +1,3 @@
+Traceback (most recent call last):
+    raise ValueError(
+ValueError: --enable-linear-replayssm-spec requires a linear draft chain (--speculative-eagle-topk in {None, 1}); the chunked verify kernel uses a strictly-lower causal mask and is invalid for EAGLE tree verify. Got --speculative-eagle-topk=2.

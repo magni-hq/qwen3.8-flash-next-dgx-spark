@@ -1,0 +1,2 @@
+Traceback (most recent call last):
+AssertionError: Pipeline parallelism is not compatible with overlap schedule, speculative decoding

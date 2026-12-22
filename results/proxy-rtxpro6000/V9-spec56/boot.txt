@@ -1,0 +1,42 @@
+/root/kit/vserve.sh: line 27: 12595 Killed                  HF_HUB_OFFLINE=1 setsid sglang serve "${ARGS[@]}" "$@" > "$OUT/server.log" 2>&1 < /dev/null
+BOOT FAILED after 235 s; log tail:
+                ^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/scheduler.py", line 553, in __init__
+    self.init_model_worker()
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/scheduler.py", line 1060, in init_model_worker
+    self.init_all_cuda_graphs()
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/scheduler.py", line 1043, in init_all_cuda_graphs
+    self.tp_worker.init_cuda_graphs()
+  File "/sgl-workspace/sglang/python/sglang/srt/managers/tp_worker.py", line 443, in init_cuda_graphs
+    self.model_runner.init_cuda_graphs(
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner.py", line 1076, in init_cuda_graphs
+    capture = capture_cuda_graphs(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py", line 181, in capture_cuda_graphs
+    eager_runner = EagerRunner(model_runner)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/eager_runner.py", line 155, in __init__
+    self.warmup()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 260, in warmup
+    self._flashinfer_autotune(buffers=buffers, batch_size=batch_size)
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 330, in _flashinfer_autotune
+    run_flashinfer_autotune_forward(
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/flashinfer_autotune.py", line 295, in run_flashinfer_autotune_forward
+    forward_fn()
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 324, in forward_fn
+    self._dummy_run(
+  File "/sgl-workspace/sglang/python/sglang/srt/model_executor/runner/base_runner.py", line 639, in _dummy_run
+    mr.attn_backend.init_forward_metadata(forward_batch)
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py", line 1097, in init_forward_metadata
+    attn_backend.init_forward_metadata(forward_batch)
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py", line 728, in init_forward_metadata
+    self.forward_metadata = self._metadata_from_forward_batch(forward_batch)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py", line 534, in _metadata_from_forward_batch
+    self._require_chain_speculation(
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py", line 241, in _require_chain_speculation
+    raise NotImplementedError(
+NotImplementedError: Qwen QSA requires speculative_num_draft_tokens <= the QSA compress ratio (4): the pending index-key ring holds one group; got 6
+
+[2026-11-23 01:47:19] Received sigquit from a child process. It usually means the child failed.
+[2026-11-23 01:47:19] kill_process_tree called: parent_pid=12595, include_parent=True, pid=12595

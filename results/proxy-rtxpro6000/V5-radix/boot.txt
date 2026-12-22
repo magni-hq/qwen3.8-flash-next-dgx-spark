@@ -1,0 +1,2 @@
+ready in 246 s (V5-radix)
+stopped V5-radix (pid 8933)
