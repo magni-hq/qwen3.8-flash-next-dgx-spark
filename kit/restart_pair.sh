@@ -11,8 +11,8 @@
 # Needs HEAD_SSH: the command that runs a shell on the head (rank 0), e.g. "ssh -o BatchMode=yes user@RANK0_HOST".
 # Every step is logged to results/NAME/restart.log; a failed boot keeps both ranks' log tails.
 set -uo pipefail
-MINE=${MINE:-/tmp/flashnext}        # overridable only so a sandbox can rehearse the control flow
-RES=${RES:-/tmp/flashnext-bench/results}
+MINE=${MINE:-$(cd "$(dirname "$0")" && pwd)}        # overridable only so a sandbox can rehearse the control flow
+RES=${RES:-${KIT:-$MINE}/results}
 BASE=${BASE:-$MINE/cfg/baseline}           # mkcmd.py with an empty diff (byte-identical to the reference launcher)
 URL=${URL:?set URL to the rank-0 server, e.g. http://RANK0_HOST:30000}
 BOOT_TIMEOUT_S=${BOOT_TIMEOUT_S:-1500}

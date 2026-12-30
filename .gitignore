@@ -22,3 +22,7 @@ id_rsa*
 .agents/
 .vscode/
 __pycache__/
+
+/kit/prompts-real.json
+/kit/results/
+__pycache__/

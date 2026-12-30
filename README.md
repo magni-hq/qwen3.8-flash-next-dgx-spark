@@ -137,11 +137,19 @@ no limit   prefill ███ 0.31 + decode → 0                 → ~800 tok/s 
 | [`vast/`](kit/vast) | proxy box | Serve one configuration in one box, then GSM8K, acceptance, bench and profile arms |
 | [`summarize.py`](kit/summarize.py), [`trace_breakdown.py`](kit/trace_breakdown.py) | any | A table row per run; kernel-family shares from a torch profiler trace |
 
-**Not included:**
-- **The load generator (`bench.py`) and the GSM8K-100 gate (`quality.py`) used for these numbers.** `fx.sh` expects them in `$KIT`.
-  - `bench.py` streams `/v1/completions` with random-word prompts, `ignore_eos` and 256 output tokens, in cells of `words:concurrency:requests`.
-  - `quality.py` runs GSM8K-100, greedy, over the chat API at 16 concurrent.
-- Server logs, system snapshots and profiler traces.
+### Run the public measurement clients
+
+Use Python 3.10+ on rank 1. Review the ShareGPT and GSM8K dataset terms before downloading. Keep the rendered prompts local. Set `URL` to your own rank 0 server before measuring.
+
+```bash
+python3 -m pip install Jinja2==3.1.6
+python3 kit/prepare.py
+python3 -m unittest discover -s kit -p test_clients.py
+bash kit/fx.sh measure public-run
+python3 kit/summarize.py kit/results public-run
+```
+
+These replacement clients do not reconstruct the historical measurements. They use seeded random words, streamed token usage, the first 100 GSM8K test questions with strict final-answer matching, and a newly sampled ShareGPT panel. Each plan cell specifies words, concurrent requests and total requests. The server must stream usage and honor `ignore_eos`. For the proxy scripts, copy the prepared kit and the contents of `kit/vast/` into `/root/kit/` on the proxy. Historical server logs and profiler traces are excluded.
 
 ## Results
 - [`results/sparks/`](results/sparks): the untouched server.

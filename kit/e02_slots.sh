@@ -7,8 +7,8 @@
 #   - quality.py again (GSM8K-100)
 set -euo pipefail
 URL=${URL:?set URL to the rank-0 server, e.g. http://RANK0_HOST:30000}
-KIT=${KIT:-/tmp/flashnext-bench}
-MINE=${MINE:-/tmp/flashnext}
+KIT=${KIT:-$(cd "$(dirname "$0")" && pwd)}
+MINE=${MINE:-$(cd "$(dirname "$0")" && pwd)}
 OUT=$KIT/results/${1:-E02-slots-and-realtext}
 mkdir -p "$OUT"
 log() { printf '%s %s\n' "$(date -u +%H:%M:%SZ)" "$*" | tee -a "$OUT/run.log"; }

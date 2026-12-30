@@ -6,11 +6,11 @@
 #                                 1 s GPU/memory telemetry; waits until the server is idle first
 #   fx.sh accept   RUN [CONC]     real-text acceptance only
 #
-# Results: /tmp/flashnext-bench/results/RUN/ (one folder per run; summary.txt is the human line).
+# Results: kit/results/RUN/ (one folder per run; summary.txt is the human line).
 set -euo pipefail
 
-KIT=${KIT:-/tmp/flashnext-bench}  # the bench client (bench.py, quality.py; not in this repo); results/ lands here
-MINE=${MINE:-/tmp/flashnext}  # this kit (fx.sh, accept.py, prompts-real.json)
+KIT=${KIT:-$(cd "$(dirname "$0")" && pwd)}
+MINE=${MINE:-$(cd "$(dirname "$0")" && pwd)}  # this kit (fx.sh, accept.py, prompts-real.json)
 URL=${URL:?set URL to the rank-0 server, e.g. http://RANK0_HOST:30000}
 DEFAULT_PLAN="800:1:4,800:2:8,800:4:12,800:6:18,6000:1:3,12000:1:2"
 
